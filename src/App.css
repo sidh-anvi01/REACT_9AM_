@@ -1,0 +1,13 @@
+h1{
+    color: blue;
+    background-color: red;
+    font-size: 60px;
+    padding: 20px 30px ;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.image{
+    height: 100px;
+    width: 100px;
+}
